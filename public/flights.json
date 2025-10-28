@@ -1,0 +1,5 @@
+[
+  { "flight": "SQ318", "destination": "London Heathrow", "time": "09:45", "status": "Boarding" },
+  { "flight": "TR420", "destination": "Bangkok", "time": "10:15", "status": "On Time" },
+  { "flight": "MH602", "destination": "Kuala Lumpur", "time": "11:00", "status": "Delayed" }
+]
